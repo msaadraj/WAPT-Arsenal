@@ -8,7 +8,16 @@
 <img src="https://img.shields.io/badge/MODULES-6-6366F1?style=for-the-badge&labelColor=0B1020" alt="Modules">
 <img src="https://img.shields.io/badge/FOCUS-WEB%20APP%20PENTEST-A855F7?style=for-the-badge&labelColor=0B1020" alt="Focus">
 <img src="https://img.shields.io/badge/LICENSE-MIT-22D3EE?style=for-the-badge&labelColor=0B1020" alt="License">
-<img src="https://img.shields.io/badge/PRs-WELCOME-6366F1?style=for-the-badge&labelColor=0B1020" alt="PRs welcome">
+
+<br>
+
+<a href="https://github.com/msaadraj/WAPT-Arsenal/stargazers"><img src="https://img.shields.io/github/stars/msaadraj/WAPT-Arsenal?style=flat-square&logo=github&color=6366F1&labelColor=0B1020" alt="Stars"></a>
+<a href="https://github.com/msaadraj/WAPT-Arsenal/network/members"><img src="https://img.shields.io/github/forks/msaadraj/WAPT-Arsenal?style=flat-square&logo=git&color=06B6D4&labelColor=0B1020" alt="Forks"></a>
+<a href="https://github.com/msaadraj/WAPT-Arsenal/issues"><img src="https://img.shields.io/github/issues/msaadraj/WAPT-Arsenal?style=flat-square&color=A855F7&labelColor=0B1020" alt="Issues"></a>
+<a href="https://github.com/msaadraj/WAPT-Arsenal/commits/main"><img src="https://img.shields.io/github/last-commit/msaadraj/WAPT-Arsenal?style=flat-square&color=22D3EE&labelColor=0B1020" alt="Last commit"></a>
+<img src="https://img.shields.io/badge/PRs-welcome-6366F1?style=flat-square&labelColor=0B1020" alt="PRs welcome">
+<img src="https://img.shields.io/badge/maintained-yes-06B6D4?style=flat-square&labelColor=0B1020" alt="Maintained">
+<img src="https://img.shields.io/badge/made%20in-Pakistan-A855F7?style=flat-square&labelColor=0B1020" alt="Made in Pakistan">
 
 <br><br>
 
@@ -18,40 +27,41 @@
 
 <br>
 
-<a href="#module-1">Recon</a> &nbsp;/&nbsp;
-<a href="#module-2">Scanning</a> &nbsp;/&nbsp;
-<a href="#module-3">Discovery</a> &nbsp;/&nbsp;
-<a href="#module-4">Vulnerabilities</a> &nbsp;/&nbsp;
-<a href="#module-5">Exploitation</a> &nbsp;/&nbsp;
-<a href="#module-6">Wordlists</a>
+<a href="#module-1">🔭 Recon</a> &nbsp;·&nbsp;
+<a href="#module-2">📡 Scanning</a> &nbsp;·&nbsp;
+<a href="#module-3">🧭 Discovery</a> &nbsp;·&nbsp;
+<a href="#module-4">🎯 Vulnerabilities</a> &nbsp;·&nbsp;
+<a href="#module-5">💥 Exploitation</a> &nbsp;·&nbsp;
+<a href="#module-6">📚 Wordlists</a> &nbsp;·&nbsp;
+<a href="#quick-start">⚡ Quick Start</a>
 
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## About
+## 📖 About
 
 WAPT Arsenal follows the order of a real engagement. You start at reconnaissance, narrow down to endpoints and parameters, hunt for vulnerabilities, then validate and exploit. Every module is a set of small tables, so you can scan a category in seconds and jump straight to the tool you need.
 
 <img src="assets/workflow.svg" alt="Workflow: recon, scan, discover, hunt, exploit" width="100%">
 
-### How to read the tables
+### 🏷️ How to read the tables
 
 | Tag | Meaning |
 |-----|---------|
 | `PRIMARY` | Recommended default. Actively maintained and the first tool to reach for. |
 | `OPTIONAL` | Alternative, situational, or complementary option. |
 
-## Contents
+## 🗂️ Contents
 
 | Module | Covers | |
 |:------:|--------|:-:|
-| **01** | Information Gathering: subdomains, DNS, takeover, WHOIS/ASN, OSINT, dorking | [Open](#module-1) |
-| **02** | Scanning: ports, tech fingerprinting, WAF detection, screenshots | [Open](#module-2) |
-| **03** | Content & Endpoint Discovery: directories, URLs, JavaScript, parameters | [Open](#module-3) |
-| **04** | Vulnerability Discovery: templates, XSS, SQLi, SSRF, CORS/TLS, CMS, proxies | [Open](#module-4) |
-| **05** | Exploitation & Validation: auth attacks, JWT, out-of-band, exploit search | [Open](#module-5) |
-| **06** | Wordlists: SecLists, Assetnote, payload and password lists | [Open](#module-6) |
+| **01** 🔭 | Information Gathering: subdomains, DNS, takeover, WHOIS/ASN, OSINT, dorking | [Open](#module-1) |
+| **02** 📡 | Scanning: ports, tech fingerprinting, WAF detection, screenshots | [Open](#module-2) |
+| **03** 🧭 | Content & Endpoint Discovery: directories, URLs, JavaScript, parameters | [Open](#module-3) |
+| **04** 🎯 | Vulnerability Discovery: templates, XSS, SQLi, SSRF, CORS/TLS, CMS, proxies | [Open](#module-4) |
+| **05** 💥 | Exploitation & Validation: auth attacks, JWT, out-of-band, exploit search | [Open](#module-5) |
+| **06** 📚 | Wordlists: SecLists, Assetnote, payload and password lists | [Open](#module-6) |
 
 <details>
 <summary><b>Full index of sub-modules</b></summary>
@@ -75,6 +85,61 @@ WAPT Arsenal follows the order of a real engagement. You start at reconnaissance
 
 **06 Wordlists**
 [Wordlists](#module-6)
+
+</details>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## ⚡ Quick Start
+
+New to the list? This is a lean default stack that covers a full engagement with a handful of tools.
+
+| Stage | Recommended stack |
+|-------|-------------------|
+| 🔭 Recon | Subfinder, Amass, DNSx, httpx |
+| 📡 Scan | Naabu, Nmap, wafw00f, Gowitness |
+| 🧭 Discover | Katana, GAU, FFUF, Arjun |
+| 🎯 Hunt | Nuclei, Dalfox, SQLmap, Corsy |
+| 💥 Validate | Interactsh, jwt_tool, Hydra, SearchSploit |
+| 📚 Wordlists | SecLists, Assetnote |
+
+<details>
+<summary><b>Install the core Go tools</b></summary>
+
+<br>
+
+Requires [Go](https://go.dev/dl/) 1.21 or newer.
+
+```bash
+go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest
+go install -v github.com/projectdiscovery/httpx/cmd/httpx@latest
+go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest
+go install -v github.com/projectdiscovery/naabu/v2/cmd/naabu@latest
+go install -v github.com/projectdiscovery/katana/cmd/katana@latest
+go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest
+go install -v github.com/projectdiscovery/interactsh/cmd/interactsh-client@latest
+go install -v github.com/ffuf/ffuf/v2@latest
+go install -v github.com/lc/gau/v2/cmd/gau@latest
+go install -v github.com/hahwul/dalfox/v2@latest
+go install -v github.com/tomnomnom/waybackurls@latest
+go install -v github.com/tomnomnom/anew@latest
+go install -v github.com/tomnomnom/qsreplace@latest
+```
+
+</details>
+
+<details>
+<summary><b>Example pipeline: from domain to findings</b></summary>
+
+<br>
+
+```bash
+# Run only against targets you are authorized to test
+subfinder -d example.com -silent | anew subs.txt
+httpx -l subs.txt -silent | anew live.txt
+katana -list live.txt -silent | anew urls.txt
+nuclei -l live.txt -severity medium,high,critical -o findings.txt
+```
 
 </details>
 
@@ -200,7 +265,7 @@ WAPT Arsenal follows the order of a real engagement. You start at reconnaissance
 
 | Tool | Tier | Description | Link |
 |------|------|-------------|------|
-| Dork-list generator (custom) | `PRIMARY` | Target-based dork lists built per engagement | *Custom, built in-framework* |
+| Dork-list generator (custom) | `PRIMARY` | Target-based Google dork lists, built per engagement from a reference list | [Gist](https://gist.github.com/sundowndev/283efaddbcf896ab405488330d1bbc06) |
 | pagodo | `PRIMARY` | Automates Google dork searching using the GHDB | [GitHub](https://github.com/opsdisk/pagodo) |
 | GitHub dork lists | `OPTIONAL` | Curated GitHub search dorks for secrets | [GitHub](https://github.com/techgaun/github-dorks) |
 | Shodan dork lists | `OPTIONAL` | Curated Shodan queries | [GitHub](https://github.com/jakejarvis/awesome-shodan-queries) |
@@ -488,7 +553,7 @@ WAPT Arsenal follows the order of a real engagement. You start at reconnaissance
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome. To add a tool:
 
@@ -498,11 +563,24 @@ Contributions are welcome. To add a tool:
 4. Add only tools that are actively maintained and relevant to web application testing.
 5. Open a Pull Request.
 
-## Disclaimer
+<a href="https://github.com/msaadraj/WAPT-Arsenal/graphs/contributors"><img src="https://contrib.rocks/image?repo=msaadraj/WAPT-Arsenal" alt="Contributors"></a>
+
+## ⭐ Support
+
+If WAPT Arsenal saves you time, a star helps other testers find it.
+
+<a href="https://star-history.com/#msaadraj/WAPT-Arsenal&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=msaadraj/WAPT-Arsenal&type=Date&theme=dark">
+    <img src="https://api.star-history.com/svg?repos=msaadraj/WAPT-Arsenal&type=Date" alt="Star history" width="100%">
+  </picture>
+</a>
+
+## ⚠️ Disclaimer
 
 This repository is for **authorized security testing and educational purposes only**. Test only systems you own or have explicit written permission to assess. The maintainers are not responsible for misuse or damage. Every listed tool has its own license and terms; review them before use.
 
-## License
+## 📄 License
 
 Released under the [MIT License](LICENSE).
 
@@ -510,14 +588,14 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-<img src="assets/logo.svg" alt="WAPT Arsenal" width="300">
+<img src="assets/logo.svg" alt="WAPT Arsenal" width="340">
 
 <br>
 
-<sub>Created by <b>Muhammad Saad</b></sub>
+<sub>Created with care by <b>Muhammad Saad</b> · <a href="https://github.com/msaadraj">@msaadraj</a></sub>
 
-<br>
+<br><br>
 
-<a href="#">Back to top</a>
+<a href="#">⬆ Back to top</a>
 
 </div>
